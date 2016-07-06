@@ -15,6 +15,7 @@ All the linking process implements also a procedure for maintenance, able to sea
 * Previous version of the DoGi database
 
 **WARNING** All the scripts are implemented using the following parameters for MySQL: user: _root_ password _no_password_
+To set the MySQL password, change it in the main script (with extension `.sh`) file for each Linked Data source.
 
 ## License
 [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
