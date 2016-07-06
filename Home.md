@@ -1,4 +1,4 @@
-# Welcome to the Dogi-Linking Wiki!
+# Welcome to the DoGi-Linking Wiki!
 
 This repository contains the scripts used by the DoGi project to extract links from the Linked Data cloud and connect them to the DoGi database.
 The Linked Data sources are:
