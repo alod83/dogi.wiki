@@ -17,7 +17,7 @@ All the linking process implements also a procedure for maintenance, able to sea
 **WARNING** All the scripts are implemented using the following parameters for MySQL: user: _root_ password _no_password_
 At the moment you must change them file by file. **TODO** add a single point.
 
-## DBPedia
+## DBpedia
 The software is contained in the folder "dbpedia". In order to extract and filter new links, you should invoke the script `run_dbpedia.sh` from a shell. The script must be executed within the folder with the following parameters:
 
 `./run_dbpedia.sh -o old_database -n new_database`
