@@ -15,7 +15,6 @@ All the linking process implements also a procedure for maintenance, able to sea
 * Previous version of the DoGi database
 
 **WARNING** All the scripts are implemented using the following parameters for MySQL: user: _root_ password _no_password_
-At the moment you must change them file by file. **TODO** add a single point.
 
 ## License
 [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
