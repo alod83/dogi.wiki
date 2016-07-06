@@ -8,7 +8,7 @@ The Linked Data sources are:
 
 All the linking process implements also a procedure for maintenance, able to search in the Linked Data cloud only new entries added to the DoGi database.
 
-## Requirements
+## Prerequisites
 * PHP >= 5.5
 * MySQL
 * Current version of the DoGi database
@@ -16,6 +16,13 @@ All the linking process implements also a procedure for maintenance, able to sea
 
 **WARNING** All the scripts are implemented using the following parameters for MySQL: user: _root_ password _no_password_
 At the moment you must change them file by file. **TODO** add a single point.
+
+## License
+[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+## Getting the source
+Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
+
 
 ## DBpedia
 The software is contained in the folder "dbpedia". In order to extract and filter new links, you should invoke the script `run_dbpedia.sh` from a shell. The script must be executed within the folder with the following parameters:
@@ -29,4 +36,3 @@ TBD
 
 ## BPR
 TBD
-
