@@ -23,6 +23,7 @@ At the moment you must change them file by file. **TODO** add a single point.
 ## Getting the source
 Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
 
+`git clone git@github.com:alod83/dogi.git`
 
 ## DBpedia
 The software is contained in the folder "dbpedia". In order to extract and filter new links, you should invoke the script `run_dbpedia.sh` from a shell. The script must be executed within the folder with the following parameters:
