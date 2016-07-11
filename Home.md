@@ -8,6 +8,8 @@ The Linked Data sources are:
 
 All the linking process implements also a procedure for maintenance, able to search in the Linked Data cloud only new entries added to the DoGi database.
 
+In addition, the repository contains the VOID description of the full Linked Dataset. The VOID file (`void.ttl`) is contained in the folder `void`.
+
 ## Prerequisites
 * PHP >= 5.5
 * MySQL
