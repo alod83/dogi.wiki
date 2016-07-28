@@ -30,6 +30,8 @@ In addition, clone the repository `templates` in the same directory of the dogi 
 `git clone git@github.com:alod83/templates.git`
 
 The structure of folders must be the following:
-* `root directory`
-1. `templates`
-2. `dogi`
+`root directory`
+
+- `templates`
+
+- `dogi`
