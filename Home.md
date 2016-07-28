@@ -24,3 +24,12 @@ To set the MySQL password, change it in the main script file (with extension `.s
 Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
 
 `git clone git@github.com:alod83/dogi.git`
+
+In addition, clone the repository `templates` in the same directory of the dogi repository
+
+`git clone git@github.com:alod83/templates.git`
+
+The structure of folders must be the following:
+* `root directory`
+1. `templates`
+2. `dogi`
