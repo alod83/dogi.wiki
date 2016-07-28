@@ -31,7 +31,7 @@ In addition, clone the repository `templates` in the same directory of the dogi 
 
 The structure of folders must be the following:
 
-- `root directory`
+`root directory`
 
 -- `templates`
 
