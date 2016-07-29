@@ -40,6 +40,7 @@ The structure of folders must be the following:
 Finally, import in your DoGi database all the tables contained in the folder `table`.
 
 ## Run the code
-In order to run the code, invoke the following command:
+Before running the code, you should set your mysql credential in the file `utilities/input.sh`.
+Then, you can run the code through the following command:
 
 `./run_linking.sh -o <old_db_name> -n <new_db_name`
