@@ -36,3 +36,10 @@ The structure of folders must be the following:
 -- `templates`
 
 -- `dogi`
+
+Finally, import in your DoGi database all the tables contained in the folder `table`.
+
+## Run the code
+In order to run the code, invoke the following command:
+
+`./run_linking.sh -o <old_db_name> -n <new_db_name`
