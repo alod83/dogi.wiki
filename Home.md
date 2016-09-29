@@ -25,18 +25,6 @@ Get the code by forking the GitHub repository and cloning your fork, or directly
 
 `git clone git@github.com:alod83/dogi.git`
 
-In addition, clone the repository `templates` in the same directory of the dogi repository
-
-`git clone git@github.com:alod83/templates.git`
-
-The structure of folders must be the following:
-
-`root directory`
-
--- `templates`
-
--- `dogi`
-
 Finally, import in your DoGi database all the tables contained in the folder `table`.
 
 ## Run the code
